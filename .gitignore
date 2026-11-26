@@ -41,3 +41,8 @@ htmlcov/
 # Системные файлы ОС
 .DS_Store
 Thumbs.db
+
+alembic/__pycache__/
+alembic/versions/__pycache__/
+*.py[cod]
+*$py.class
